@@ -1,5 +1,4 @@
-# Gestor de Inventario
-
+### [Inventory Manager](https://github.com/AlexGarrido18/GestorIventario)
 Aplicación de consola en Java para gestionar el inventario de productos de una tienda. Permite registrar productos, consultar sus datos, modificar existencias y mostrar la información completa del inventario.
 
 Proyecto de aprendizaje, hecho por mi cuenta para practicar Java.
