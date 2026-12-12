@@ -187,6 +187,7 @@ public class gestorIventario {
                 System.out.println("Introduzca `1´ para continuar");
                 System.out.println("Introduzca `2´ para salir");
                 int continua = sc.nextInt();
+                sc.nextLine();
 
                 if (continua == 1) {
                     salir = false;
