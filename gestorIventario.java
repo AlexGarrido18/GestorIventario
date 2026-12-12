@@ -28,7 +28,7 @@ public class gestorIventario {
                 System.out.println("4. Mostrar información del inventario.");
                 System.out.print("Marque la opción que desee (1-4) -> ");
                 int opcion = sc.nextInt();
-
+                sc.nextLine();
                 switch (opcion) {
                     case 1:
                         registroProductos();
@@ -172,7 +172,7 @@ public class gestorIventario {
         do {
             try {
                 System.out.print("Indique el nombre del producto que desea registrar: ");
-                String nombreProducto = sc.next();
+                String nombreProducto = sc.nextLine();
                 System.out.print("Ingrese la cantidad del producto que va a ingresar: ");
                 int cantidadProducto = sc.nextInt();
 
