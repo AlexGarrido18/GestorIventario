@@ -15,11 +15,11 @@ public class gestorIventario {
     }
 
     public static void menu() {
-        boolean continuar=true;
+        boolean continuar = true;
 
         System.out.println("Bienvenido al programa `Leroy Merlin´");
         try {
-         while (continuar) {
+            while (continuar) {
 
                 System.out.println("A continuación, ¿Que desea realizar?");
                 System.out.println("1. Registrar un producto.");
@@ -49,20 +49,20 @@ public class gestorIventario {
                 String nuevaAccion = sc.next().toLowerCase();
 
                 switch (nuevaAccion) {
-                   case "si","sí":
-                    continuar=true;
-                    break;
-                    case "no":
-                        continuar=false;
+                    case "si", "sí":
+                        continuar = true;
                         break;
-                        default:
-                           throw new ErrorContinuar("Valor introducido no válido"); 
+                    case "no":
+                        continuar = false;
+                        break;
+                    default:
+                        throw new ErrorContinuar("Valor introducido no válido");
 
                 }
             }
         } catch (OpcionNoValida e) {
             System.out.println(e.getMessage());
-        }catch (ErrorContinuar e) {
+        } catch (ErrorContinuar e) {
             System.out.println(e.getMessage());
         }
 
@@ -166,9 +166,8 @@ public class gestorIventario {
     }
 
     public static void registroProductos() {
-        Scanner sc = new Scanner(System.in);
 
-        boolean salir;
+        boolean salir=false;
 
         do {
             try {
@@ -199,7 +198,7 @@ public class gestorIventario {
                 System.out.println(e.getMessage());
             }
 
-        } while (salir = false);
+        } while (!salir);
 
     }
 
@@ -231,7 +230,8 @@ class OpcionNoValida extends Exception {
         super(mensaje);
     }
 }
-    class ErrorContinuar extends Exception {
+
+class ErrorContinuar extends Exception {
     public ErrorContinuar(String mensaje) {
         super(mensaje);
     }
